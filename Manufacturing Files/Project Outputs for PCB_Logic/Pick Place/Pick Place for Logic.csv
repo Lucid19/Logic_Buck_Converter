@@ -1,0 +1,48 @@
+Altium Designer Pick and Place Locations
+C:\Users\Public\Documents\Altium\PCB_Logic\Project Outputs for PCB_Logic\Pick Place\Pick Place for Logic.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       29/11/26
+Time:       21:49
+Revision:   dd20462e976593de93420fce308044601b7d8d79
+Variant:    No variations
+Units used: mil
+
+"Designator","Comment","Layer","Footprint","Center-X(mil)","Center-Y(mil)","Rotation","Description"
+"J8","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","4074.311mil","4295.426mil","180","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"J7","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","4074.311mil","4095.782mil","180","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"D1","SMAJ48A","BottomLayer","FP-SMAJ-MFG","4840.000mil","4135.000mil","270","TVS DIODE 48V 77.4V SMA"
+"P1","S2B-PH-K-S(LF)(SN)","TopLayer","JST-S2B-PH-K-S_V","4643.543mil","4175.000mil","90","Male Header, Pitch 2 mm, 1 x 2 Position, Height 4.8 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"P7","S2B-PH-K-S(LF)(SN)","TopLayer","JST-S2B-PH-K-S_V","4425.000mil","4168.543mil","180","Male Header, Pitch 2 mm, 1 x 2 Position, Height 4.8 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"J6","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","4460.000mil","3536.653mil","0","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"J5","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","3805.630mil","3595.000mil","0","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"J4","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","3550.630mil","3595.000mil","0","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"J3","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","3550.630mil","3390.000mil","0","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"J2","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","3805.000mil","3386.653mil","0","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"J1","B2B-PH-K-S(LF)(SN)","TopLayer","JST-B2B-PH-K-S_V","4760.000mil","3431.653mil","0","Male Header, Pitch 2 mm, 1 x 2 Position, Height 6 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"
+"U1","LM76005RNPR","TopLayer","FP-RNP0030A-MFG","4172.382mil","3765.949mil","0","3.5-V TO 60-V, 5-A SYNCHRONOUS S"
+"R8","Resistor 100k +/-1% 0603 100 mW","BottomLayer","RESC1608X55X25ML10T15","4155.659mil","3560.000mil","0","Chip Resistor, 100 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric)"
+"R7","Resistor 100k +/-1% 0603 100 mW","BottomLayer","RESC1608X55X25ML10T15","4285.000mil","3545.000mil","270","Chip Resistor, 100 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric)"
+"R5","Resistor 100k +/-1% 0805 125 mW","TopLayer","RESC2013X70X40ML20T20","4410.000mil","3285.000mil","180","Chip Resistor, 1MOhm, +/- 1%, 0.125 W, -55 to 155 degC, 0805 (2012 Metric)"
+"R4","Resistor 100k +/-1% 0603 100 mW","TopLayer","RESC1608X55X25ML10T15","4185.000mil","3540.000mil","90","Chip Resistor, 100 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric)"
+"R3","Resistor 100k +/-1% 0603 100 mW","TopLayer","RESC1608X55X25ML10T15","4096.250mil","3540.000mil","270","Chip Resistor, 100 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric)"
+"R2","Resistor 100k +/-1% 0805 125 mW","BottomLayer","RESC2013X70X40ML20T20","4295.000mil","3860.000mil","270","Chip Resistor, 1MOhm, +/- 1%, 0.125 W, -55 to 155 degC, 0805 (2012 Metric)"
+"R1","Resistor 100k +/-1% 0805 125 mW","BottomLayer","RESC2013X70X40ML20T20","4455.000mil","3803.868mil","0","Chip Resistor, 100 KOhm, +/- 1%, 0.125 W, -55 to 155 degC, 0805 (2012 Metric)"
+"L1","IHLP6767GZER150M01","TopLayer","FP-IHLP-6767GZ-FP_3_825x1-MFG","3545.413mil","4035.000mil","180","Commercial Inductors, High Saturation Series 15uH 12.5A 19.9mO 20%"
+"DS1","19-217/R6C-AL1M2VY/3T","TopLayer","EVRL-0603-2_V","4415.000mil","3375.000mil","180","Chip LED, Red, 5 V, 25 mA, -40 to 85 degC, 2-Pin SMD (0603), RoHS, Tape and Reel"
+"C14","GRM32ER71A476ME15K","TopLayer","FP-GRM32E-0_3-0_2-MFG","3240.000mil","3430.000mil","0","Chip Multilayer Ceramic Capacitors for General Purpose, 1210, 47uF, X7R, 15%, 20%, 10V"
+"C13","GRM32ER71A476ME15K","BottomLayer","FP-GRM32E-0_3-0_2-MFG","4595.000mil","3310.000mil","270","Chip Multilayer Ceramic Capacitors for General Purpose, 1210, 47uF, X7R, 15%, 20%, 10V"
+"C12","GRM32ER71A476ME15K","BottomLayer","FP-GRM32E-0_3-0_2-MFG","3647.061mil","3492.495mil","0","Chip Multilayer Ceramic Capacitors for General Purpose, 1210, 47uF, X7R, 15%, 20%, 10V"
+"C11","GRM32ER71A476ME15K","TopLayer","FP-GRM32E-0_3-0_2-MFG","3240.000mil","3595.000mil","0","Chip Multilayer Ceramic Capacitors for General Purpose, 1210, 47uF, X7R, 15%, 20%, 10V"
+"C10","GRM32ER71A476ME15K","TopLayer","FP-GRM32E-0_3-0_2-MFG","3240.000mil","3275.000mil","0","Chip Multilayer Ceramic Capacitors for General Purpose, 1210, 47uF, X7R, 15%, 20%, 10V"
+"C9","GRM32ER71A476ME15K","BottomLayer","FP-GRM32E-0_3-0_2-MFG","4230.000mil","4130.000mil","270","Chip Multilayer Ceramic Capacitors for General Purpose, 1210, 47uF, X7R, 15%, 20%, 10V"
+"C8","EEUFR2A101","TopLayer","FP-RAD-TH-D_10_0_5-L_20_2-MFG","4700.000mil","3801.939mil","90","Aluminum Electrolytic Capacitors (Radial Lead Type) 100uF ±20% 100V"
+"C7","12065C105J4T2A","BottomLayer","FP-1206-L_3_2_0_2-W_1_6_0-IPC_B","3990.000mil","3760.000mil","90","Automotive Ceramic Capacitor, 1206, 1uF, 5%, X7R, 15%, 50V"
+"C6","06033C223MAT2A","TopLayer","CAPC1608X90X35ML15T15","4280.000mil","3545.000mil","270",""
+"C5","VJ0603Y473KXJCW1BC","BottomLayer","CAPC1608X95X40LL15T15","3884.238mil","3745.000mil","180",""
+"C4","EMK316AB7475KLHT","TopLayer","FP-1206-L_3_2_0_2-W_1_6_0-IPC_C","4325.000mil","3815.000mil","90","None"
+"C3","EMK316AB7475KLHT","TopLayer","FP-1206-L_3_2_0_2-W_1_6_0-IPC_C","4425.000mil","3815.000mil","90","None"
+"C2","TMK107BJ105MK-T","TopLayer","FP-0603-L_1_6_0_1-W_0_8_0-IPC_C","4005.000mil","3685.000mil","90","None"
+"C1","C1608X7R1C474K080AC","TopLayer","FP-C1608-080-0_1-IPC_C","4005.000mil","3790.000mil","270","Multilayer Ceramic Capacitors 470nF ±10% 16V X7R SMD 0603"

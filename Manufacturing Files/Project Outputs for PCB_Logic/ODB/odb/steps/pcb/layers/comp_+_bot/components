@@ -1,0 +1,153 @@
+UNITS=MM
+#
+#Component attribute names
+#
+@0 .comp_mount_type
+@1 .comp_height
+@2 .no_pop
+@3 .comp_ignore
+@4 .comp_variant_list
+@5 .placement_layer
+
+#
+#Component attribute text strings
+#
+&0 bottom_layer
+
+# CMP 0
+CMP 11 122.936 105.029 90 N D1 SMAJ48A ;0=1,1=0.0000,5=0
+PRP Automotive 'No'
+PRP Breakdown_Voltage '53.3V'
+PRP Category 'Diode'
+PRP ComponentLink2Description 'Datasheet'
+PRP ComponentLink2URL 'https://www.bourns.com/docs/product-datasheets/smaj.pdf?sfvrsn=d2266a96_9'
+PRP Device_Class_L1 'Circuit Protection'
+PRP Device_Class_L2 'TVS Diodes'
+PRP Device_Class_L3 'unset'
+PRP Digikey_Description 'TVS DIODE 48V 77.4V SMA'
+PRP Direction 'Unidirectional'
+PRP Height '2.29mm'
+PRP Lead_Free 'Yes'
+PRP Manufacturer 'Bourns Inc.'
+PRP Manufacturer_Part_Number 'SMAJ48A'
+PRP Max_Junction_Temp '+150°C'
+PRP Mouser_Description 'TVS Diodes - Transient Voltage Suppressors 48volts 5uA 5.2 Amps Uni-Dir'
+PRP Number_Of_Channels '1'
+PRP Octopart 'https://octopart.com/smaj48a-bourns-12809387'
+PRP Package 'SMAJ'
+PRP Peak_Pulse_Current '5.2A'
+PRP Peak_Pulse_Power '400W'
+PRP Reverse_Standoff_Voltage '48V'
+PRP RoHS 'TRUE'
+PRP Temperature '-55°C to +150°C'
+PRP Temperature_Range_High '+150°C'
+PRP Temperature_Range_Low '-55°C'
+TOP 0 122.936 107.01399984 90 N 8 0 1
+TOP 1 122.936 103.04400016 90 N 2 30 2
+#
+# CMP 1
+CMP 14 105.55374876 90.424 180 N R8 Resistor_100k_+/-1%_0603_100_mW ;0=1,1=0.5500,5=0
+PRP Case/Package '0603'
+PRP Max_Operating_Temperature '155°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mounting_Technology 'SM'
+PRP Pins '2'
+PRP Power '100mW'
+PRP RoHS_Compliant 'True'
+PRP Tolerance '1%'
+PRP Value '100k'
+PRP Voltage_Rating '50V'
+TOP 0 104.80374772 90.424 90 N 1 10 1
+TOP 1 106.30374726 90.424 90 N 10 1 2
+#
+# CMP 2
+CMP 14 108.839 90.043 90 N R7 Resistor_100k_+/-1%_0603_100_mW ;0=1,1=0.5500,5=0
+PRP Case/Package '0603'
+PRP Max_Operating_Temperature '155°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mounting_Technology 'SM'
+PRP Pins '2'
+PRP Power '100mW'
+PRP RoHS_Compliant 'True'
+PRP Tolerance '1%'
+PRP Value '206.83k'
+PRP Voltage_Rating '50V'
+TOP 0 108.839 90.79300104 180 N 2 16 1
+TOP 1 108.839 89.2930015 180 N 12 0 2
+#
+# CMP 3
+CMP 15 109.093 98.044 90 N R2 Resistor_100k_+/-1%_0805_125_mW ;0=1,1=0.7000,5=0
+PRP Case/Package '0805'
+PRP Max_Operating_Temperature '155°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mounting_Technology 'SM'
+PRP Pins '2'
+PRP Power '125mW'
+PRP RoHS_Compliant 'True'
+PRP Tolerance '1%'
+PRP Value '1M'
+PRP Voltage_Rating '150V'
+TOP 0 109.093 99.01899932 180 N 2 11 1
+TOP 1 109.093 97.06899814 180 N 11 1 2
+#
+# CMP 4
+CMP 15 113.157 96.61825482 180 N R1 Resistor_100k_+/-1%_0805_125_mW ;0=1,1=0.7000,5=0
+PRP Case/Package '0805'
+PRP Max_Operating_Temperature '155°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mounting_Technology 'SM'
+PRP Pins '2'
+PRP Power '125mW'
+PRP RoHS_Compliant 'True'
+PRP Tolerance '1%'
+PRP Value '100k'
+PRP Voltage_Rating '150V'
+TOP 0 112.18200068 96.61825482 90 N 11 0 1
+TOP 1 114.13200186 96.61825482 90 N 13 2 2
+#
+# CMP 5
+CMP 7 116.713 84.074 90 N C13 GRM32ER71A476ME15K ;0=1,1=0.0000,5=0
+PRP RoHS_Compliant 'Yes'
+TOP 0 116.713 85.72399924 90 N 1 9 1
+TOP 1 116.713 82.42400076 90 N 2 20 2
+#
+# CMP 6
+CMP 7 92.63535448 88.70937808 180 N C12 GRM32ER71A476ME15K ;0=1,1=0.0000,5=0
+PRP RoHS_Compliant 'Yes'
+TOP 0 90.98535524 88.70937808 0 N 1 1 1
+TOP 1 94.28535372 88.70937808 0 N 2 31 2
+#
+# CMP 7
+CMP 7 107.442 104.902 90 N C9 GRM32ER71A476ME15K ;0=1,1=0.0000,5=0
+PRP RoHS_Compliant 'Yes'
+TOP 0 107.442 106.55199924 90 N 1 8 1
+TOP 1 107.442 103.25200076 90 N 2 9 2
+#
+# CMP 8
+CMP 4 101.346 95.504 270 N C7 12065C105J4T2A ;0=1,1=0.0000,5=0
+PRP Capacitance '1uF'
+PRP Case/Package '1206'
+PRP Dielectric 'X7R'
+PRP Length '0.126inch'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Package_Quantity '2000'
+PRP Packaging 'Tape and Reel'
+PRP Ratings 'AEC-Q200'
+PRP RoHS_Compliant 'Yes'
+PRP Thickness '0.037inch'
+PRP Tolerance '5%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+PRP Width '0.063inch'
+TOP 0 101.346 94.10321794 270 N 1 2 1
+TOP 1 101.346 96.90478206 270 N 2 6 2
+#
+# CMP 9
+CMP 1 98.6596452 95.123 0 N C5 VJ0603Y473KXJCW1BC ;0=1,1=0.9500,5=0
+PRP Manufacturer 'Vitramon'
+PRP Part_Number 'VJ0603Y473KXJCW1BC'
+TOP 0 99.259644 95.123 270 N 6 0 1
+TOP 1 98.05964386 95.123 270 N 2 4 2
+#

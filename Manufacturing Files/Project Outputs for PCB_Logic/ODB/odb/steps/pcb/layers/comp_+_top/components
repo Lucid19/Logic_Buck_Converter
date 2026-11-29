@@ -1,0 +1,473 @@
+UNITS=MM
+#
+#Component attribute names
+#
+@0 .comp_mount_type
+@1 .comp_height
+@2 .no_pop
+@3 .comp_ignore
+@4 .comp_variant_list
+@5 .placement_layer
+
+#
+#Component attribute text strings
+#
+&0 top_layer
+
+# CMP 0
+CMP 12 103.4874994 109.653832 180 N J8 B2B-PH-K-S(LF)(SN) ;0=2,1=6.0000,5=0
+PRP Datasheet_URL 'http://datasheet.octopart.com/B2B-PH-K-S%28LF%29%28SN%29-JST-datasheet-8324864.pdf'
+PRP Datasheet_Version 'Nov-08'
+PRP Manufacturer 'JST'
+PRP Manufacturer_URL 'http://www.jst.com/home2.html'
+PRP No_of_Positions '2'
+PRP Pitch '2mm'
+PRP Style/Orientation 'StraightHeader/Plug'
+PRP Termination 'Crimp'
+PRP Type 'ShroudedHeader'
+TOP 0 104.48749994 109.1038331 180 N 1 6 1
+TOP 1 102.48749886 109.1038331 0 N 2 33 2
+#
+# CMP 1
+CMP 12 103.4874994 104.58286424 180 N J7 B2B-PH-K-S(LF)(SN) ;0=2,1=6.0000,5=0
+PRP Datasheet_URL 'http://datasheet.octopart.com/B2B-PH-K-S%28LF%29%28SN%29-JST-datasheet-8324864.pdf'
+PRP Datasheet_Version 'Nov-08'
+PRP Manufacturer 'JST'
+PRP Manufacturer_URL 'http://www.jst.com/home2.html'
+PRP No_of_Positions '2'
+PRP Pitch '2mm'
+PRP Style/Orientation 'StraightHeader/Plug'
+PRP Termination 'Crimp'
+PRP Type 'ShroudedHeader'
+TOP 0 104.48749994 104.03286534 180 N 1 7 1
+TOP 1 102.48749886 104.03286534 0 N 2 35 2
+#
+# CMP 2
+CMP 13 120.396 106.045 270 N P1 S2B-PH-K-S(LF)(SN) ;0=2,1=4.8000,5=0
+PRP Case/Package 'S2B-PH-K-S'
+PRP Connector_Type 'Header'
+PRP Datasheet_URL 'http://www.jst-mfg.com/product/pdf/eng/ePH.pdf'
+PRP Datasheet_Version 'Dec-12'
+PRP Gender 'Male'
+PRP Manufacturer 'Japan Solderless Terminals'
+PRP Max_Current_Rating ''
+PRP Max_Operating_Temperature '85°C'
+PRP Min_Operating_Temperature '-25°C'
+PRP Mounting_Technology 'SM'
+PRP Package_Description 'Male Header, Pitch 2 mm, 1 x 2 Position, Height 4.8 mm, Tail Length 3.4 mm'
+PRP Package_Reference 'S2B-PH-K-S'
+PRP Pins ''
+PRP RoHS_Compliant 'Unknown'
+PRP Voltage_Rating ''
+TOP 0 117.94599728 105.04499946 270 N 2 27 1
+TOP 1 117.94599728 107.04500054 270 N 8 2 2
+#
+# CMP 3
+CMP 13 112.395 108.331 180 N P7 S2B-PH-K-S(LF)(SN) ;0=2,1=4.8000,5=0
+PRP Case/Package 'S2B-PH-K-S'
+PRP Connector_Type 'Header'
+PRP Datasheet_URL 'http://www.jst-mfg.com/product/pdf/eng/ePH.pdf'
+PRP Datasheet_Version 'Dec-12'
+PRP Gender 'Male'
+PRP Manufacturer 'Japan Solderless Terminals'
+PRP Max_Current_Rating ''
+PRP Max_Operating_Temperature '85°C'
+PRP Min_Operating_Temperature '-25°C'
+PRP Mounting_Technology 'SM'
+PRP Package_Description 'Male Header, Pitch 2 mm, 1 x 2 Position, Height 4.8 mm, Tail Length 3.4 mm'
+PRP Package_Reference 'S2B-PH-K-S'
+PRP Pins ''
+PRP RoHS_Compliant 'Unknown'
+PRP Voltage_Rating ''
+TOP 0 113.39500054 105.88099728 180 N 2 28 1
+TOP 1 111.39499946 105.88099728 180 N 10 2 2
+#
+# CMP 4
+CMP 12 113.284 89.281 0 N J6 B2B-PH-K-S(LF)(SN) ;0=2,1=6.0000,5=0
+PRP Datasheet_URL 'http://datasheet.octopart.com/B2B-PH-K-S%28LF%29%28SN%29-JST-datasheet-8324864.pdf'
+PRP Datasheet_Version 'Nov-08'
+PRP Manufacturer 'JST'
+PRP Manufacturer_URL 'http://www.jst.com/home2.html'
+PRP No_of_Positions '2'
+PRP Pitch '2mm'
+PRP Style/Orientation 'StraightHeader/Plug'
+PRP Termination 'Crimp'
+PRP Type 'ShroudedHeader'
+TOP 0 112.28399946 89.8309989 0 N 1 3 1
+TOP 1 114.28400054 89.8309989 180 N 2 5 2
+#
+# CMP 5
+CMP 12 96.66299946 90.7630011 0 N J5 B2B-PH-K-S(LF)(SN) ;0=2,1=6.0000,5=0
+PRP Datasheet_URL 'http://datasheet.octopart.com/B2B-PH-K-S%28LF%29%28SN%29-JST-datasheet-8324864.pdf'
+PRP Datasheet_Version 'Nov-08'
+PRP Manufacturer 'JST'
+PRP Manufacturer_URL 'http://www.jst.com/home2.html'
+PRP No_of_Positions '2'
+PRP Pitch '2mm'
+PRP Style/Orientation 'StraightHeader/Plug'
+PRP Termination 'Crimp'
+PRP Type 'ShroudedHeader'
+TOP 0 95.66299892 91.313 0 N 1 4 1
+TOP 1 97.663 91.313 180 N 2 8 2
+#
+# CMP 6
+CMP 12 90.18599946 90.7630011 0 N J4 B2B-PH-K-S(LF)(SN) ;0=2,1=6.0000,5=0
+PRP Datasheet_URL 'http://datasheet.octopart.com/B2B-PH-K-S%28LF%29%28SN%29-JST-datasheet-8324864.pdf'
+PRP Datasheet_Version 'Nov-08'
+PRP Manufacturer 'JST'
+PRP Manufacturer_URL 'http://www.jst.com/home2.html'
+PRP No_of_Positions '2'
+PRP Pitch '2mm'
+PRP Style/Orientation 'StraightHeader/Plug'
+PRP Termination 'Crimp'
+PRP Type 'ShroudedHeader'
+TOP 0 89.18599892 91.313 0 N 1 5 1
+TOP 1 91.186 91.313 180 N 2 22 2
+#
+# CMP 7
+CMP 12 90.18599946 85.5560011 0 N J3 B2B-PH-K-S(LF)(SN) ;0=2,1=6.0000,5=0
+PRP Datasheet_URL 'http://datasheet.octopart.com/B2B-PH-K-S%28LF%29%28SN%29-JST-datasheet-8324864.pdf'
+PRP Datasheet_Version 'Nov-08'
+PRP Manufacturer 'JST'
+PRP Manufacturer_URL 'http://www.jst.com/home2.html'
+PRP No_of_Positions '2'
+PRP Pitch '2mm'
+PRP Style/Orientation 'StraightHeader/Plug'
+PRP Termination 'Crimp'
+PRP Type 'ShroudedHeader'
+TOP 0 89.18599892 86.106 0 N 1 18 1
+TOP 1 91.186 86.106 180 N 2 23 2
+#
+# CMP 8
+CMP 12 96.647 85.471 0 N J2 B2B-PH-K-S(LF)(SN) ;0=2,1=6.0000,5=0
+PRP Datasheet_URL 'http://datasheet.octopart.com/B2B-PH-K-S%28LF%29%28SN%29-JST-datasheet-8324864.pdf'
+PRP Datasheet_Version 'Nov-08'
+PRP Manufacturer 'JST'
+PRP Manufacturer_URL 'http://www.jst.com/home2.html'
+PRP No_of_Positions '2'
+PRP Pitch '2mm'
+PRP Style/Orientation 'StraightHeader/Plug'
+PRP Termination 'Crimp'
+PRP Type 'ShroudedHeader'
+TOP 0 95.64699946 86.0209989 0 N 1 17 1
+TOP 1 97.64700054 86.0209989 180 N 2 26 2
+#
+# CMP 9
+CMP 12 120.904 86.614 0 N J1 B2B-PH-K-S(LF)(SN) ;0=2,1=6.0000,5=0
+PRP Datasheet_URL 'http://datasheet.octopart.com/B2B-PH-K-S%28LF%29%28SN%29-JST-datasheet-8324864.pdf'
+PRP Datasheet_Version 'Nov-08'
+PRP Manufacturer 'JST'
+PRP Manufacturer_URL 'http://www.jst.com/home2.html'
+PRP No_of_Positions '2'
+PRP Pitch '2mm'
+PRP Style/Orientation 'StraightHeader/Plug'
+PRP Termination 'Crimp'
+PRP Type 'ShroudedHeader'
+TOP 0 119.90399946 87.1639989 0 N 1 19 1
+TOP 1 121.90400054 87.1639989 180 N 2 18 2
+#
+# CMP 10
+CMP 10 105.9784901 95.6551046 0 N U1 LM76005RNPR ;0=1,1=0.0000,5=0
+PRP RoHS_Compliant 'Yes'
+TOP 0 104.15348994 98.15510468 0 N 3 4 1
+TOP 1 104.15348994 97.65510568 0 N 3 7 2
+TOP 2 104.15348994 97.15510414 0 N 3 6 3
+TOP 3 104.15348994 96.65510514 0 N 3 1 4
+TOP 4 104.15348994 96.1551036 0 N 3 2 5
+TOP 5 104.15348994 95.6551046 0 N 4 1 6
+TOP 6 104.15348994 95.1551056 0 N 0 2 7
+TOP 7 104.15348994 94.65510406 0 N 5 1 8
+TOP 8 104.15348994 94.15510506 0 N 1 20 9
+TOP 9 104.15348994 93.65510352 0 N 12 1 10
+TOP 10 104.15348994 93.15510452 0 N 6 1 11
+TOP 11 105.22848906 92.75510532 0 N 7 0 12
+TOP 12 105.7284906 92.75510532 0 N 2 19 13
+TOP 13 106.2284896 92.75510532 0 N 2 14 14
+TOP 14 106.72849114 92.75510532 0 N 2 12 15
+TOP 15 107.80349026 93.15510452 0 N 10 0 16
+TOP 16 107.80349026 93.65510352 0 N 2 15 17
+TOP 17 107.80349026 94.15510506 0 N 11 2 18
+TOP 18 107.80349026 94.65510406 0 N 0 1 19
+TOP 19 107.80349026 95.1551056 0 N 13 7 20
+TOP 20 107.80349026 95.6551046 0 N 13 6 21
+TOP 21 107.80349026 96.1551036 0 N 13 5 22
+TOP 22 107.80349026 96.65510514 0 N 0 0 23
+TOP 23 107.80349026 97.15510414 0 N 2 13 24
+TOP 24 107.80349026 97.65510568 0 N 2 3 25
+TOP 25 107.80349026 98.15510468 0 N 2 2 26
+TOP 26 106.72849114 98.55510388 0 N 0 3 27
+TOP 27 106.2284896 98.55510388 0 N 0 6 28
+TOP 28 105.7284906 98.55510388 0 N 0 5 29
+TOP 29 105.22848906 98.55510388 0 N 0 4 30
+TOP 30 105.9784901 95.6551046 0 N 2 21 31
+#
+# CMP 11
+CMP 15 112.014 83.439 180 N R5 Resistor_100k_+/-1%_0805_125_mW ;0=1,1=0.7000,5=0
+PRP Case/Package '0805'
+PRP Max_Operating_Temperature '155°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mounting_Technology 'SM'
+PRP Pins '2'
+PRP Power '125mW'
+PRP RoHS_Compliant 'True'
+PRP Tolerance '1%'
+PRP Value '1M'
+PRP Voltage_Rating '150V'
+TOP 0 112.98899932 83.439 90 N 9 0 1
+TOP 1 111.03899814 83.439 90 N 1 12 2
+#
+# CMP 12
+CMP 14 106.299 89.916 270 N R4 Resistor_100k_+/-1%_0603_100_mW ;0=1,1=0.5500,5=0
+PRP Case/Package '0603'
+PRP Max_Operating_Temperature '155°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mounting_Technology 'SM'
+PRP Pins '2'
+PRP Power '100mW'
+PRP RoHS_Compliant 'True'
+PRP Tolerance '1%'
+PRP Value '25k'
+PRP Voltage_Rating '50V'
+TOP 0 106.299 89.16599896 180 N 2 7 1
+TOP 1 106.299 90.6659985 180 N 7 2 2
+#
+# CMP 13
+CMP 14 104.04475 89.916 90 N R3 Resistor_100k_+/-1%_0603_100_mW ;0=1,1=0.5500,5=0
+PRP Case/Package '0603'
+PRP Max_Operating_Temperature '155°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mounting_Technology 'SM'
+PRP Pins '2'
+PRP Power '100mW'
+PRP RoHS_Compliant 'True'
+PRP Tolerance '1%'
+PRP Value '100k'
+PRP Voltage_Rating '50V'
+TOP 0 104.04475 90.66600104 0 N 7 3 1
+TOP 1 104.04475 89.1660015 0 N 1 16 2
+#
+# CMP 14
+CMP 8 90.05350036 102.489 180 N L1 IHLP6767GZER150M01 ;0=1,1=0.0000,5=0
+PRP Case/Package '6767'
+PRP Contact_Plating 'Tin'
+PRP Core_Material 'Metal'
+PRP Current_Rating '12.5A'
+PRP DC_Resistance_(DCR) '19.9mR'
+PRP Depth '17.15mm'
+PRP Height '7mm'
+PRP Height_-_Seated_(Max) '0.157inch'
+PRP Inductance '15uH'
+PRP Lead_Free 'Lead Free'
+PRP Length '17.28mm'
+PRP Max_DC_Current '25A'
+PRP Max_Operating_Temperature '125°C'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Package_Quantity '200'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP Saturation_Current '25A'
+PRP Self_Resonant_Frequency '2MHz'
+PRP Shielding 'Shielded'
+PRP Termination 'SMD/SMT'
+PRP Test_Frequency '100kHz'
+PRP Tolerance '20%'
+PRP Width '0.675inch'
+TOP 0 98.171 102.489 180 N 3 5 1
+TOP 1 81.93600072 102.489 180 N 1 14 2
+#
+# CMP 15
+CMP 2 112.141 85.725 180 N DS1 19-217/R6C-AL1M2VY/3T ;0=1,1=0.5000,5=0
+PRP Case/Package '0603'
+PRP Colour 'Red'
+PRP Datasheet_URL 'https://datasheet.ciiva.com/4688/el-19-217-r6c-al1m2vy-3tpdf-187026-4688713.pdf'
+PRP Datasheet_Version 'Rev. 1, 01/2005'
+PRP Forward_Current ''
+PRP Forward_Voltage '2.2V'
+PRP Lens_Style 'Clear'
+PRP Manufacturer 'Everlight Electronics'
+PRP Manufacturer_URL 'http://www.everlight.com/'
+PRP Max_Operating_Temperature ''
+PRP Max_Power_Dissipation ''
+PRP Min_Operating_Temperature ''
+PRP Mounting_Technology 'SM'
+PRP Nominal_Vf ''
+PRP Package_Description '2-Pin Surface Mount Device, Body 1.6 x 0.8 mm'
+PRP Package_Reference '0603'
+PRP Pins ''
+PRP Power ''
+PRP RoHS_Compliant 'False'
+TOP 0 112.89100104 85.725 180 N 9 1 1
+TOP 1 111.39099896 85.725 180 N 2 17 2
+#
+# CMP 16
+CMP 7 82.296 87.122 0 N C14 GRM32ER71A476ME15K ;0=1,1=0.0000,5=0
+PRP RoHS_Compliant 'Yes'
+TOP 0 80.64600076 87.122 0 N 1 13 1
+TOP 1 83.94599924 87.122 0 N 2 25 2
+#
+# CMP 17
+CMP 7 82.296 91.313 0 N C11 GRM32ER71A476ME15K ;0=1,1=0.0000,5=0
+PRP RoHS_Compliant 'Yes'
+TOP 0 80.64600076 91.313 0 N 1 11 1
+TOP 1 83.94599924 91.313 0 N 2 29 2
+#
+# CMP 18
+CMP 7 82.296 83.185 0 N C10 GRM32ER71A476ME15K ;0=1,1=0.0000,5=0
+PRP RoHS_Compliant 'Yes'
+TOP 0 80.64600076 83.185 0 N 1 15 1
+TOP 1 83.94599924 83.185 0 N 2 34 2
+#
+# CMP 19
+CMP 9 119.38 96.56925568 270 N C8 EEUFR2A101 ;0=2,1=0.0000,5=0
+PRP Capacitance '100uF'
+PRP Diameter '10mm'
+PRP Dielectric_Material 'Aluminium'
+PRP Height '20mm'
+PRP Lead_Diameter '0.6mm'
+PRP Lead_Length '17mm'
+PRP Lead_Pitch '5mm'
+PRP Life_(Hours) '10000Hour'
+PRP Max_Operating_Temperature '105°C'
+PRP Min_Operating_Temperature '-40°C'
+PRP REACH_SVHC 'No SVHC'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'FR'
+PRP Termination 'Radial'
+PRP Tolerance '20%'
+PRP Voltage '100V'
+PRP Voltage_Rating '100V'
+PRP Voltage_Rating_(DC) '100V'
+TOP 0 119.38 94.0692556 270 N 13 1 1
+TOP 1 119.38 99.06925576 270 N 8 1 2
+#
+# CMP 20
+CMP 0 108.712 90.043 90 N C6 06033C223MAT2A ;0=1,1=0.9000,5=0
+PRP Manufacturer 'AVX Interconnect / Elco'
+PRP Part_Number '06033C223MAT2A'
+TOP 0 108.712 90.89300084 0 N 7 1 1
+TOP 1 108.712 89.1930017 0 N 1 21 2
+#
+# CMP 21
+CMP 5 109.855 96.901 270 N C4 EMK316AB7475KLHT ;0=1,1=0.0000,5=0
+PRP Capacitance '4.7uF'
+PRP Case_Code_(Imperial) '1206'
+PRP Case_Code_(Metric) '3216'
+PRP Case/Package '1206'
+PRP Contact_Plating 'Tin'
+PRP Dielectric 'X7R'
+PRP Halogen_Free 'Halogen Free'
+PRP Height '1.6mm'
+PRP Lead_Free 'Lead Free'
+PRP Length '3.2mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Ratings 'AEC-Q200'
+PRP RoHS_Compliant 'Yes'
+PRP Termination 'SMD/SMT'
+PRP Thickness '0.071inch'
+PRP Tolerance '10%'
+PRP Voltage_Rating '16V'
+PRP Voltage_Rating_(DC) '16V'
+PRP Width '1.6mm'
+TOP 0 109.855 95.65011604 270 N 13 3 1
+TOP 1 109.855 98.1518865 270 N 2 32 2
+#
+# CMP 22
+CMP 5 112.395 96.901 270 N C3 EMK316AB7475KLHT ;0=1,1=0.0000,5=0
+PRP Capacitance '4.7uF'
+PRP Case_Code_(Imperial) '1206'
+PRP Case_Code_(Metric) '3216'
+PRP Case/Package '1206'
+PRP Contact_Plating 'Tin'
+PRP Dielectric 'X7R'
+PRP Halogen_Free 'Halogen Free'
+PRP Height '1.6mm'
+PRP Lead_Free 'Lead Free'
+PRP Length '3.2mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Ratings 'AEC-Q200'
+PRP RoHS_Compliant 'Yes'
+PRP Termination 'SMD/SMT'
+PRP Thickness '0.071inch'
+PRP Tolerance '10%'
+PRP Voltage_Rating '16V'
+PRP Voltage_Rating_(DC) '16V'
+PRP Width '1.6mm'
+TOP 0 112.395 95.65011604 270 N 13 4 1
+TOP 1 112.395 98.1518865 270 N 2 24 2
+#
+# CMP 23
+CMP 3 101.727 93.599 270 N C2 TMK107BJ105MK-T ;0=1,1=0.0000,5=0
+PRP Capacitance '1uF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Construction 'Flat'
+PRP Depth '0.8mm'
+PRP Dielectric 'X5R'
+PRP Halogen_Free 'Halogen Free'
+PRP Height '0.45mm'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '85°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Package_Quantity '4000'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP Resistor_Type 'Ceramic'
+PRP Series 'M'
+PRP Termination 'SMD/SMT'
+PRP Thickness '0.02inch'
+PRP Tolerance '20%'
+PRP Voltage '25V'
+PRP Voltage_Rating '25V'
+PRP Voltage_Rating_(DC) '25V'
+PRP Width '0.8mm'
+TOP 0 101.727 93.02181548 270 N 2 10 1
+TOP 1 101.727 94.17618452 270 N 5 2 2
+#
+# CMP 24
+CMP 6 101.727 96.266 90 N C1 C1608X7R1C474K080AC ;0=1,1=0.0000,5=0
+PRP Capacitance '470nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Construction 'Flat'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Dielectric_Material 'Ceramic'
+PRP Height '0.8mm'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Number_of_Pins '2'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP REACH_SVHC 'No SVHC'
+PRP Resistor_Type 'Ceramic'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'C'
+PRP Termination 'SMD/SMT'
+PRP Thickness '0.037inch'
+PRP Tolerance '10%'
+PRP Voltage '16V'
+PRP Voltage_Rating '16V'
+PRP Voltage_Rating_(DC) '16V'
+PRP Weight '7.1E-05oz'
+PRP Width '0.031inch'
+TOP 0 101.727 96.8065247 90 N 3 3 1
+TOP 1 101.727 95.7254753 90 N 4 2 2
+#

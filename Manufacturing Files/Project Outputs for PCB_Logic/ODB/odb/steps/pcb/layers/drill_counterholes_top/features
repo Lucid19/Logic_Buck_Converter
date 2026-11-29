@@ -1,0 +1,23 @@
+UNITS=MM
+#Layer_Color=9474304
+#
+#Feature symbol names
+#
+$0 r3556
+
+#
+#Feature attribute names
+#
+@0 .geometry
+@1 .drill
+
+#
+#Feature attribute text strings
+#
+&0 VIA_D0.0000H3556.0000C4572.0000
+
+#
+#Layer features
+#
+P 81.788 77.216 0 P 0 0 ;0=0,1=2
+P 120.65 112.903 0 P 0 0 ;0=0,1=2
