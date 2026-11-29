@@ -1,69 +1,26 @@
-# AI ASSISTANT 🚀
-Designed as an ESP32 based board for TTS (Text to Speech) and STT (Speech to Text) communicating with AI API through enabled WiFi. Set up with an Electret Condenser Microphone and 1W speaker with an amplified signal. This board is suitable for hobbyists and is capable of being hand soldered.
+# Logic Buck-Converter 🚀
+Designed to take 48V from a long tether and step-down to 5V using a LM76005RNPR. Capable of 25W (5V, 5A) Power Output, designed to power Motor Control Boards, Manipulator Logic and Network Switches with a safety margin ~1.5x nominal usage. 
+
+A TVS diode is installed to protect from transient spikes caused by heavy inductive loads from Motor Regulators, as well as hardware sequencing with the enable pin which shuts-down Motor Regulators in-case of under-voltage sag on logic power-lines which could cause dangerous behaviour subsea.
 
 ## 📋 Features
-* ⚡ Input Voltage: 3.3V - 10V
-* 🧩 MCU: ESP32-S3-WROOM (WiFi enabled)
-* 📢 Speaker: 1W 8ohm impedance (SP-4005Y)
-* 📏 Size: 95x65mm
-* 🔌 USB-C charging and programming
+* ⚡ Input Voltage: 3.3V - 65V (transient)
+* 👷 TVS Diode - 400W Over-Current Protection
+* 📟 Multiple Outputs JST - Can deliver up to 1A to each device
+* 🔋 Bulk Capacitance - Supplies board during load spikes
+* 📏 Size - 51x47mm
 
 ## 🔌 Pinout
-INTEGRATED
-* | GPIO01 | Microphone-Amplifier Input | ADC
-* | GPIO10 | DAC Audio Sync | I2S
-* | GPIO11 | Digital Audio Output to DAC | I2S
-* | GPIO12 | DAC Serial Clock | I2S
-* | GPIO45 | Blue LED | GPIO
-* | GPIO46 | Green LED | GPIO
-
-USB DIFFERENTIALS
-* | GPIO19 | Negative
-* | GPIO20 | Positive
-
-GENERAL 
-* | RX | UART | Do not connect during firmware update |
-* | TX | UART |
-* | GPIO35 | SPI/GENERIC | I/O
-* | GPIO36 | SPI/GENERIC | I/O
-* | GPIO37 | SPI/GENERIC | I/O
-* | GPIO38 | GENERIC/RGB | I/O
-* | GPIO39 | JTAG (MTCK) | I/O
-* | GPIO40 | JTAG (MTDO) | I/O 
-* | GPIO41 | JTAG (MTDI) | I/O
-* | GPIO42 | JTAG (MTMS) | I/O
-
-(RTC Supported)
-* | GPIO13 | Digital I/O, PWM, SPI/I2C/UART | I/O
-* | GPIO14 | Digital I/O, PWM, SPI/I2C/UART | I/O
-* | GPIO15 | Digital I/O, PWM, SPI/I2C/UART | I/O
-* | GPIO16 | Digital I/O, PWM, SPI/I2C/UART | I/O
-* | GPIO21 | Digital I/O, PWM, SPI/I2C/UART | I/O
-  
-* | A2-A9 | Analog sensing interface | Input |
-
-Note: This board is NOT compatible with Octal PSRAM (R8) modules. Use Quad SPI (N4/N8/R2) versions only.
-
-## 🛠 Setup & Usage
-Programmable using Arduino IDE or VS Code + PlatformIO
-To upload code:
-1. Short the Boot Jumper
-2. Press and release the Reset button (or toggle the power). The chip "looks" at GPIO 0, sees it is Low, and enters Download Mode.
-3. Start the upload in your software (Arduino/PlatformIO).
-4. Once finished, remove the jumper.
-5. Press Reset again to run your code.
+* Power Output - J1-J8 - JST (max 1A draw)
+* Hardware Sequencing - P2 - JST (With Signal Return)
+* Power input - P1 - 3.3V to 60V (cont.)
 
 ## 📦 Key Components
-* ESP32-S3-WROOM
-* TPC114S1-VR DAC Converter
-* PAM8406DR Sound Amplifier
-* CMA-4544PF-W Electret Condenser Microphone
-* TPS77833 LDO Regulator
-* USB-C 16-pin Connector
+* LM76005RNPR - Regulator
+* SMAJ48A - TVS Diode
+* S(B for horizontal)2B-PH-K-S(LF)(SN) - JST connectors
 
-## estimated price (as of 14/03/26)
-£13.60 (components) + £3.76-£6.78 (JLPCB)
-= £17.36-£20.38 + shipping fees
-
+## estimated price (as of 29/11/26)
+£12.35 (components) + £3.76-£6.78 (JLPCB) = £16.11-£19.13
 ---
 *Created by Daumantas Dauksas - 2026*
